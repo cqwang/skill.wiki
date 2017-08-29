@@ -9,4 +9,8 @@
 		<li><a href="https://github.com/cqwang/fly/wiki/IPC" target="_blank">IPC</a></li>
 		<li><a href="https://github.com/cqwang/fly/wiki/UML" target="_blank">UML</a></li>
 	</ul>
+	<li><h2>2&nbsp;问题界定</h2></li>
+	<ul>
+		<li><a href="https://github.com/cqwang/fly/wiki/%E9%97%AE%E9%A2%98%E7%95%8C%E5%AE%9A" target="_blank">案例分析</a></li>
+	</ul>
 </ul>
