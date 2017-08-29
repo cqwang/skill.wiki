@@ -10,7 +10,21 @@
 		<li><a href="https://github.com/cqwang/fly/wiki/UML" target="_blank">UML</a></li>
 	</ul>
 	<li><h2>2&nbsp;问题界定</h2></li>
+	<p>架构师的职责之一，是发现问题、界定问题，然后才是解决问题。</p>
+	<p>使用性能分析工具模拟，或Windbg进行dump分析，截止目前，已经界定和解决了几十个比较严重的生产问题，还算是经验丰富了，不过真多东西真心需要慢慢琢磨。</p>
+	<p>不过百度首页搜索，竟然大多是别人的转载或&ldquo;原创&rdquo;，很是心累，所以后来慢慢的写的分享就少了。</p>
 	<ul>
-		<li><a href="https://github.com/cqwang/fly/wiki/%E9%97%AE%E9%A2%98%E7%95%8C%E5%AE%9A" target="_blank">案例分析</a></li>
+		<li>
+			<p>相关分享：</p>
+			<p>
+				<a href="http://www.cnblogs.com/LoveOfPrince/p/6653341.html" target="_blank">Windbg DUMP分析（原创汇总）</a>
+			</p>
+			<p>
+				<a href="http://www.cnblogs.com/LoveOfPrince/p/6991054.html" target="_blank">高CPU、数据库无法读写的真凶</a>
+			</p>
+			<p>
+				<a href="http://www.cnblogs.com/LoveOfPrince/p/6032523.html" target="_blank">记一次内存泄漏DUMP分析</a>
+			</p>
+		</li>
 	</ul>
 </ul>
