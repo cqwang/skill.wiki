@@ -1,34 +1,24 @@
-<!DOCTYPE html>
-<html lang="zh-cn">
-
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>码农的收获季-知识结构整理</title>
-		<style>
-			#body
-			{
-				overflow-y: scroll;
-				font-family: "微软雅黑";
-				font-size:15px; 
-				line-height:25px;
-			}
-			
-			.cqwangtree li {position: relative;margin-left: -15px;list-style: none;}
-			.cqwangtree li .leaf{margin-left: -18px !important;}
-			.cqwangtree li .leaf{background:url(http://files.cnblogs.com/files/LoveOfPrince/leafme.bmp) no-repeat;color: #002446;padding-left: 21px;text-decoration:none;display: block; height: 48px;}
-			.cqwangtree li input{position: absolute;left: 0;margin-left: 0;opacity: 0;z-index: 2;cursor: pointer;top: 0;height:50px; width:100%;}
-			.cqwangtree input + ol{display: none;}
-			.cqwangtree input + ol > li { height: 0; overflow: hidden; margin-left: -14px !important; padding-left: 1px; } 
-			.cqwangtree li .branch {cursor: pointer;display: block;padding-left: 17px;padding-bottom:20px; background: url(http://files.cnblogs.com/files/LoveOfPrince/branchme.bmp) no-repeat 0px 1px;}
-			.cqwangtree input:checked + ol {margin: -22px 0 0 -44px;padding:27px 0 0 80px;height: auto;display: block;}
-			.cqwangtree input:checked + ol > li { height: auto;}
-			.cqwangtree a { text-decoration:none;}
-		</style>
-	</head>
-
-	<body>
-		<div>
+<div>
+			<style>
+				#body
+				{
+					overflow-y: scroll;
+					font-family: "微软雅黑";
+					font-size:15px; 
+					line-height:25px;
+				}
+				
+				.cqwangtree li {position: relative;margin-left: -15px;list-style: none;}
+				.cqwangtree li .leaf{margin-left: -18px !important;}
+				.cqwangtree li .leaf{background:url(http://files.cnblogs.com/files/LoveOfPrince/leafme.bmp) no-repeat;color: #002446;padding-left: 21px;text-decoration:none;display: block; height: 48px;}
+				.cqwangtree li input{position: absolute;left: 0;margin-left: 0;opacity: 0;z-index: 2;cursor: pointer;top: 0;height:50px; width:100%;}
+				.cqwangtree input + ol{display: none;}
+				.cqwangtree input + ol > li { height: 0; overflow: hidden; margin-left: -14px !important; padding-left: 1px; } 
+				.cqwangtree li .branch {cursor: pointer;display: block;padding-left: 17px;padding-bottom:20px; background: url(http://files.cnblogs.com/files/LoveOfPrince/branchme.bmp) no-repeat 0px 1px;}
+				.cqwangtree input:checked + ol {margin: -22px 0 0 -44px;padding:27px 0 0 80px;height: auto;display: block;}
+				.cqwangtree input:checked + ol > li { height: auto;}
+				.cqwangtree a { text-decoration:none;}
+			</style>
 			<p>本文来自我的原始博客：http://www.cnblogs.com/LoveOfPrince/p/7412680.html</p>
 			<ol class="cqwangtree">
 				<li>
@@ -1929,7 +1919,3 @@
 				</li>
 			</ol>
 		</div>
-		
-	</body>
-
-</html>
