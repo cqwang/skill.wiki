@@ -31,4 +31,17 @@
 			<li><a href="https://github.com/cqwang/fly/wiki/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2%E5%B1%82" target="_blank">用户界面层</a></li>
 		</ul>
 	</li>
+	<li>
+		<h2 class="branch">4.&nbsp;编程语言</h2>
+		<p>语言，通俗说只是一种人和计算机沟通的方式，类比现实中的汉语、英语等。</p>
+		<p>前前后后学过C/C++/Java/C#/Powershell/SQL/，在学校是自学的Java当时感觉挺好的，结果第一份工作却是用C#，直接导致现在想做架构的时候，看招聘要求上好多都是JAVA技术背景N年，略微有点心塞。</p>
+		<p>不过语言的本质是相同的，只要有安全、合适的应用环境，换一种语言应该也是信手拈来吧（不过有些坑还是要走过才知道的）。</p>
+		<ul>
+			<li><a href="https://github.com/cqwang/fly/wiki/.Net-Framework" target="_blank">.Net&nbsp;Framework</a></li>
+			<li><a href="https://github.com/cqwang/fly/wiki/%E7%A8%8B%E5%BA%8F%E9%9B%86" target="_blank">程序集</a></li>
+			<li><a href="https://github.com/cqwang/fly/wiki/%E7%A8%8B%E5%BA%8F%E5%9F%9F" target="_blank">程序域</a></li>
+			<li><a href="https://github.com/cqwang/fly/wiki/%E5%AD%98%E5%82%A8%E5%88%86%E9%85%8D" target="_blank">存储分配</a></li>
+			<li><a href="https://github.com/cqwang/fly/wiki/%E5%8F%8D%E5%B0%84%E5%8F%8A%E4%BC%98%E5%8C%96" target="_blank">反射及优化</a></li>
+		</ul>
+	</li>
 </ul>
