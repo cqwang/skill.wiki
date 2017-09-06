@@ -113,3 +113,4 @@
 		</li>
 	</ul>
 </ul>
+<p><a href="https://github.com/cqwang/skill/wiki">更多知识体系...</a></p>
