@@ -35,4 +35,5 @@
 		</ul>
 	</li>
 	<p>目前主流的是基于SOA的架构模式，Web Service技术规范是SOA主要的实现方式，在.net平台上主要采用WCF技术框架实现Web Service。</p>
+<p>此外，WebAPI便于构建基于资源的restful服务，对浏览器、移动设备有很好的支持。</p>
 </ul>
