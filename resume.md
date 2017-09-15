@@ -119,4 +119,17 @@
 		</li>
 	</ul>
 </ul>
+<ul>
+	<h2>5&nbsp;个性测试</h2>
+	<ul>
+		<li>
+			<h3>5.1&nbsp;IQ</h3>
+			<p><img src="http://files.cnblogs.com/files/LoveOfPrince/iq.gif"/></p>
+		</li>
+		<li>
+			<h3>5.2&nbsp;EQ</h3>
+			<p><img src="http://files.cnblogs.com/files/LoveOfPrince/eq.gif"/></p>
+		</li>
+	</ul>
+</ul>
 <p><a href="https://github.com/cqwang/skill/wiki">更多知识体系...</a></p>
