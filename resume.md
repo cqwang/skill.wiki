@@ -128,7 +128,7 @@
 		</li>
 		<li>
 			<h3>5.2&nbsp;EQ</h3>
-			<p><img src="http://files.cnblogs.com/files/LoveOfPrince/eq.gif"/></p>
+			<p><img src="http://files.cnblogs.com/files/LoveOfPrince/eqq.gif"/></p>
 		</li>
 	</ul>
 </ul>
