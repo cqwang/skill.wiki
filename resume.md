@@ -12,7 +12,7 @@
 		</li>
 		<li>
 			<h3>1.3&nbsp;环境</h3>
-			<p>团队中有牛人来指导、学习和切磋。</p>
+			<p>与团队共成长，与公司共发展，相互创造价值。</p>
 		</li>
 	</ul>
 </ul>
@@ -51,32 +51,15 @@
 </ul>
 <ul>
 	<h2>4&nbsp;知识体系</h2>
-	<p>关注架构的演变、服务的重构过程、负载均衡的策略，以及设计原则、设计模式、IOC、AOP、IPC等。</p>
 	<ul>
 		<li>
-			<h3>4.1&nbsp;架构</h3>
-			<ul>
-				<li>
-					<h4>4.1.1&nbsp;价格实时计算引擎</h4>
-					<p>独立设计并实现核心代码。</p>
-					<p>主要采用DDD思想，对电商的价格体系进行划分，设计原子化的领域模型，并组合出起价、询价、验价等多种应用场景的领域模型，保证接口职责单一、领域独立，便于扩展和维护，便于并行计算。</p>
-					<p>进而降低服务之间的耦合，提高可维护性，同时避免影响用户预定流程的体验、保障线上的稳定。</p>
-					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/fuwu.gif" /></p>
-					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/wuli.gif" /></p>
-				</li>
-				<li>
-					<h4>4.1.2&nbsp;计算密集型分布式内存存储与运算平台</h4>
-					<p>参与了服务重构和优化过程中部分功能的设计和开发，以及整个服务的部署、发布、监控。</p>
-					<p>在负载均衡、CAP/NWR、垃圾回收、字符串驻留、拆分和扩展等方面有很多收获。</p>
-					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/wuds.gif" /></p>
-				</li>
-			</ul>
+			<h3>4.1&nbsp;编程语言</h3>
+			<p>精通C#、SQL，熟悉C/Java/Powershell/Python等。</p>
+			<p>在C#方面，有自己的知识整理，包括：语言基础、预定义类型、方法委托、泛型集合、异常处理、面向对象、线程模型、程序集、程序域、存储分配、反射及优化。</p>
 		</li>
 		<li>
-			<h3>4.2&nbsp;问题界定</h3>
-			<p>通过Windbg进行DUMP分析，解决高内存、高CPU、数据库连接数异常等线上问题。</p>
-			<p>通过VSAnalyseTool分析本地接口的内存、CPU使用情况，优化接口性能。</p>
-			<p>当然，日志、事件查看器、性能计数器、操作系统日志也是定位问题的常见方案。</p>
+			<h3>4.2&nbsp;数据结构与算法</h3>
+			<p>这块知识主要是大学时负责一个ACM的创新实验项目时整理的，后续慢慢补充和完善，包括数论、计算几何、线性结构、树、图、动态规划、排序等。</p>
 		</li>
 		<li>
 			<h3>4.3&nbsp;分层</h3>
@@ -104,32 +87,76 @@
 			</ul>
 		</li>
 		<li>
-			<h3>4.4&nbsp;编程语言</h3>
-			<p>精通C#、SQL，熟悉C/Java/Powershell/Python等。</p>
-			<p>在C#方面，有自己的知识整理，包括：语言基础、预定义类型、方法委托、泛型集合、异常处理、面向对象、线程模型、程序集、程序域、存储分配、反射及优化。</p>
+			<h3>4.4&nbsp;基础框架</h3>
+			<ul>
+				<li>软件仓库：Nuget。</li>
+				<li>代码仓库：Git、TFS等。</li>
+				<li>日志系统：Log4Net，异步批量持久化到文件或数据库、ES中。</li>
+				<li>埋点：Metrics.NET，统计接口耗时、调用频次等。</li>
+				<li>任务调度：Quartz.NET，定时批量执行一些计划任务。</li>
+				<li>消息队列：ActiveMQ、MSMQ等。</li>
+				<li>IOC：Autofac在某些场景下比较合适，通过IOC容器动态注入依赖关系，来创建和绑定被调用对象，不过一般而言可能稍微提高了对开发人员的要求。</li>
+				<li>
+					进程间通信：工作中主要采用基于SOA的服务架构模式，Web Service技术规范是SOA主要的实现方式，在.net平台上主要采用WCF技术框架实现Web Service。 此外，主要采用WebAPI构建基于资源的restful服务，对浏览器、移动设备有很好的支持。
+				</li>
+			</ul>
 		</li>
 		<li>
-			<h3>4.5&nbsp;IPC</h3>
-			<p>工作中主要采用基于SOA的服务架构模式，Web Service技术规范是SOA主要的实现方式，在.net平台上主要采用WCF技术框架实现Web Service。</p>
-			<p>此外，主要采用WebAPI构建基于资源的restful服务，对浏览器、移动设备有很好的支持。</p>
+			<h4>4.5&nbsp;架构的设计与重构</h4>
+			<ul>
+				<li>设计原则：深刻理解单一职责原则、开闭原则、里氏代换原则、依赖倒置原则、接口隔离原则、合成复用原则、迪米特法则。</li>
+				<li>设计模式：熟悉常用的设计模式，如创建型模式中的单例、工厂，结构型模式中的组合，行为型模式中的观察者、策略等。</li>
+				<li>服务重构：对服务间的解耦、分组和扩展有丰富的经验。</li>
+				<li>负载均衡：了解DNS负载均衡、CDN、Nginx、LVS等，以及负载均衡的请求分发方式。</li>
+			</ul>
+			<ul>
+				<li>
+					<h4>4.5.1&nbsp;价格实时计算引擎</h4>
+					<p>独立设计并实现核心代码。</p>
+					<p>主要采用DDD思想，对电商的价格体系进行划分，设计原子化的领域模型，并组合出起价、询价、验价等多种应用场景的领域模型，保证接口职责单一、领域独立，便于扩展和维护，便于并行计算。</p>
+					<p>进而降低服务之间的耦合，提高可维护性，同时避免影响用户预定流程的体验、保障线上的稳定。</p>
+					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/fuwu.gif" /></p>
+					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/wuli.gif" /></p>
+				</li>
+				<li>
+					<h4>4.5.2&nbsp;计算密集型分布式内存存储与运算平台</h4>
+					<p>参与了服务重构和优化过程中部分功能的设计和开发，以及整个服务的部署、发布、监控。</p>
+					<p>在负载均衡、CAP/NWR、垃圾回收、字符串驻留、拆分和扩展等方面有很多收获。</p>
+					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/wuds.gif" /></p>
+				</li>
+			</ul>
 		</li>
 		<li>
-			<h3>4.6&nbsp;数据结构与算法</h3>
-			<p>这块知识主要是大学时负责一个ACM的创新实验项目时整理的，后续慢慢补充和完善，包括数论、计算几何、线性结构、树、图、动态规划、排序等。</p>
+			<h3>4.6&nbsp;部署监控与问题界定</h3>
+			<ul>
+				<li>
+					<h4>4.6.1&nbsp;部署监控</h4>
+					<p>主要通过自动化的脚本或工具实现备份、发布、重启或回收。</p>
+					<p>主要通过日志、Metric、zabbix等监控系统，关注内存、CPU的异常，有条件的话也可以直接在服务器上查看事件查看器、性能分析器等。</p>
+				</li>
+				<li>
+					<h4>4.6.2&nbsp;问题界定</h4>
+					<p>通过Windbg进行DUMP分析，定位和解决高内存、高CPU、数据库连接数异常等线上问题。</p>
+					<p>通过VSAnalyseTool分析本地接口的内存、CPU使用情况，优化接口性能。</p>
+					<p>当然，日志、事件查看器、性能计数器、操作系统日志也是定位问题的常见方案。</p>
+				</li>
+			</ul>
 		</li>
 	</ul>
-</ul>
-<ul>
-	<h2>5&nbsp;个性测试</h2>
 	<ul>
-		<li>
-			<h3>5.1&nbsp;IQ</h3>
-			<p><img src="http://files.cnblogs.com/files/LoveOfPrince/iq.gif"/></p>
-		</li>
-		<li>
-			<h3>5.2&nbsp;EQ</h3>
-			<p><img src="http://files.cnblogs.com/files/LoveOfPrince/ieq.gif"/></p>
-		</li>
+		<h2>5&nbsp;个性测试</h2>
+		<ul>
+			<li>
+				<h3>5.1&nbsp;IQ</h3>
+				<p><img src="http://files.cnblogs.com/files/LoveOfPrince/iq.gif" /></p>
+			</li>
+			<li>
+				<h3>5.2&nbsp;EQ</h3>
+				<p><img src="http://files.cnblogs.com/files/LoveOfPrince/ieq.gif" /></p>
+			</li>
+		</ul>
 	</ul>
+	<p>
+		<a href="https://github.com/cqwang/skill/wiki">更多知识体系...</a>
+	</p>
 </ul>
-<p><a href="https://github.com/cqwang/skill/wiki">更多知识体系...</a></p>
