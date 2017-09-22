@@ -1,4 +1,5 @@
-<p>邮箱：001wangchaoqun@163.com</p>
+<p><a href="mailto:001wangchaoqun@163.com" style="width:80px;height:80px;background-color:#f1c40f;background-image: url(http://images2017.cnblogs.com/blog/516867/201709/516867-20170922100026728-671694522.png);"><span>发送邮件</span></a></p>
+
 <ul>
 	<h2>1&nbsp;职业期望</h2>
 	<ul>
@@ -58,45 +59,28 @@
 		</li>
 		<li>
 			<h3>4.2&nbsp;基础设施</h3>
-			<ul>
-				<li>IPC:工作中主要采用基于SOA的服务架构模式，Web Service技术规范是SOA主要的实现方式，在.net平台上主要采用WCF技术框架实现Web Service。 此外，主要采用WebAPI构建基于资源的restful服务，对浏览器、移动设备有很好的支持。</li>
-				<li>MQ：ActiveMQ、MSMQ等。</li>
-				<li>IOC：Autofac在某些场景下比较合适，通过IOC容器动态注入依赖关系，来创建和绑定被调用对象，不过一般而言可能稍微提高了对开发人员的要求。</li>
-				<li>AOP：关注与业务无关的横向切面，常用于日志系统、权限模块等。</li>
-				<li>任务调度：Quartz.NET，定时批量执行一些计划任务。常用于电商商品的起价计算、商品 概要缓存的刷新等。</li>
-				<li>软件仓库：Nuget。</li>
-				<li>代码仓库：Git、TFS等。</li>
-				<li>日志系统：Log4Net，异步批量持久化到文件或数据库、ES中。</li>
-				<li>埋点：Metrics.NET，统计接口耗时、调用频次等。</li>
-				<li>需求、任务、bug跟踪：禅道等。</li>
-				<li>负载均衡：了解DNS负载均衡、CDN、Nginx等，改进过携程SOA默认负载均衡的请求分发方式。</li>
-			</ul>
+			<p>IPC:工作中主要采用基于SOA的服务架构模式，Web Service技术规范是SOA主要的实现方式，在.net平台上主要采用WCF技术框架实现Web Service。 此外，主要采用WebAPI构建基于资源的restful服务，对浏览器、移动设备有很好的支持。</p>
+			<p>MQ：ActiveMQ、MSMQ等。</p>
+			<p>IOC：Autofac在某些场景下比较合适，通过IOC容器动态注入依赖关系，来创建和绑定被调用对象，不过一般而言可能稍微提高了对开发人员的要求。</p>
+			<p>AOP：关注与业务无关的横向切面，常用于日志系统、权限模块等。</p>
+			<p>任务调度：Quartz.NET，定时批量执行一些计划任务。常用于电商商品的起价计算、商品 概要缓存的刷新等。</p>
+			<p>软件仓库：Nuget。</p>
+			<p>代码仓库：Git、TFS等。</p>
+			<p>日志系统：Log4Net，异步批量持久化到文件或数据库、ES中。</p>
+			<p>埋点：Metrics.NET，统计接口耗时、调用频次等。</p>
+			<p>需求、任务、bug跟踪：禅道等。</p>
+			<p>负载均衡：了解DNS负载均衡、CDN、Nginx等，改进过携程SOA默认负载均衡的请求分发方式。</p>
 		</li>
 		<li>
 			<h3>4.3&nbsp;分层</h3>
 			<p>对服务的解耦、分组和扩展有丰富的经验，避免相互调用、保证高效、可用。</p>
-			<ul>
-				<li>
-					<h4>数据持久层</h4>
-					<p>使用SQLServer、MySQL、MongoDB存储结构化或半结构化数据。</p>
-				</li>
-				<li>
-					<h4>数据仓储层</h4>
-					<p>使用ADO.NET、EF等ORM工具和数据库交互，关注整体的调优方案，如读写分离、分表、SQL优化、EF预热等。</p>
-				</li>
-				<li>
-					<h4>数据缓存层</h4>
-					<p>使用Redis、Memcached以及自建缓存系统，关注CAP/NWR等。</p>
-				</li>
-				<li>
-					<h4>业务领域层</h4>
-					<p>专注领域驱动设计，有二次开发AutoMapper的经验。</p>
-				</li>
-				<li>
-					<h4>用户界面层</h4>
-					<p>玩过H5、ASP.NET MVC、css、js等，只是信手拈来。</p>
-				</li>
-			</ul>
+			<li>
+				<p>数据持久层：使用SQLServer、MySQL、MongoDB存储结构化或半结构化数据。</p>
+				<p>数据仓储层：使用ADO.NET、EF等ORM工具和数据库交互，关注整体的调优方案，如读写分离、分表、SQL优化、EF预热等。</p>
+				<p>数据缓存层：使用Redis、Memcached以及自建缓存系统，关注CAP/NWR等。</p>
+				<p>业务领域层：专注领域驱动设计，有二次开发AutoMapper的经验。</p>
+				<p>用户界面层：玩过H5、ASP.NET MVC、css、js等，只是信手拈来。</p>
+			</li>
 		</li>
 		<li>
 			<h3>4.4&nbsp;架构案例</h3>
@@ -159,8 +143,8 @@
 			</li>
 			<li>
 				<h3>5.4&nbsp;测试</h3>
-				<p>关注测试用例自测、白盒接口测试、黑盒功能测试等。</p>
-				<p>常用webapitestClient、Postman或自己开发自动化、半自动化工具，也尝试特殊场景的Mock测试。</p>
+				<p>关注测试用例自测、白盒接口测试、黑盒功能测试、压力测试等。</p>
+				<p>常用webapitestClient、Postman、SoapUI或自己开发自动化、半自动化工具，也尝试特殊场景的Mock测试。</p>
 			</li>
 			<li>
 				<h3>5.5&nbsp;发布部署</h3>
