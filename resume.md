@@ -1,5 +1,3 @@
-<p><a href="mailto:001wangchaoqun@163.com" style="width:80px;height:80px;background-color:#f1c40f;background-image: url(http://images2017.cnblogs.com/blog/516867/201709/516867-20170922100026728-671694522.png);"><span>发送邮件</span></a></p>
-
 <ul>
 	<h2>1&nbsp;职业期望</h2>
 	<ul>
