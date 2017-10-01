@@ -80,8 +80,8 @@
 					<p>独立设计并实现核心代码。</p>
 					<p>主要采用DDD思想，对电商的价格体系进行划分，设计原子化的领域模型，并组合出起价、询价、验价等多种应用场景的领域模型，保证接口职责单一、领域独立，便于扩展和维护，便于并行计算。</p>
 					<p>进而降低服务之间的耦合，提高可维护性，同时避免影响用户预定流程的体验、保障线上的稳定。</p>
-					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/fuwu.gif" /></p>
-					<p><img src="http://files.cnblogs.com/files/LoveOfPrince/wuli.gif" /></p>
+					<p><img src="http://images2017.cnblogs.com/blog/516867/201710/516867-20171001091030997-747980937.gif" /></p>
+					<p><img src="http://images2017.cnblogs.com/blog/516867/201710/516867-20171001091039794-234904962.gif" /></p>
 				</li>
 				<li>
 					<h4>计算密集型分布式内存存储与运算平台</h4>
